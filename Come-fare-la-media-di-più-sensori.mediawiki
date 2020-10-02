@@ -1,4 +1,4 @@
-Spesso in casa abbiamo più sensori e l’ideale è avere una media di tutti i sensori che abbiamo in casa.
+Spesso abbiamo più sensori di temperatura e l’ideale è avere una media di tutti i sensori che abbiamo in casa.
 
 Per fare ciò, dobbiamo creare un sensore template. 
 Basterà aggiungere in configuration.yaml il seguente codice modificandolo con i propri sensori. 
