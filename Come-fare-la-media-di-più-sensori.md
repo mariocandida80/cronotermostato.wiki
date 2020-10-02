@@ -3,7 +3,7 @@ Spesso in casa abbiamo più sensori e l’ideale è avere una media di tutti i s
 Per fare ciò, dobbiamo creare un sensore template. 
 Basterà aggiungere in configuration.yaml il seguente codice modificandolo con i propri sensori. 
 
-- platform: template
+- platform: template<br>
   sensors:
     media_temperature:
       friendly_name: "Media temperature"
